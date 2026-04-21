@@ -1,0 +1,158 @@
+@charset "utf-8";
+
+/* Nav*/
+
+/* Main Content */
+
+.container {
+	margin: 5%;
+	padding: 2%;
+	text-align: center;
+	color: #643843;
+}
+
+/* Form */
+
+  .contact-form {
+    display: flex;
+    background-color: #643843;
+    border-radius: 5px;
+    padding: 1.8em;
+	  color: white;
+  }
+  .message {
+    display: flex;
+    flex-direction: column;
+    order: 2;
+  }
+  .message > textarea {
+   flex: 1; 
+   min-width: 18em;
+  }
+  .contact {
+   	flex: 1; 
+    order: 1;
+   	margin-right: 2em; 
+  }
+  .contact input {
+    width: 100%;
+  }
+  .contact input,
+  .contact button {
+    padding: 1em;
+    margin-bottom: 1em;
+  }
+  .contact button {
+   background: gray;
+   color: white;
+   border: 0;
+   border-radius: 3px;
+  }
+
+.contact button:hover {
+   background-color: #775860;
+   color: black;
+	font-weight: bold;
+  }
+
+label, legend {
+	font-weight: bold;
+	font-size: 16px;
+}
+
+
+ /* Footer */
+
+.footer-wrapper {
+	display: grid;
+  	grid-template-columns: 2;
+  	gap: 10px;
+	text-align: center;
+	padding: 3%;
+	background-color: #370511;
+	color: white;
+}
+
+.newsletter {
+	grid-column: 1;
+	padding: 2%;
+}
+
+.newsletter h4 {
+	padding: 2%;
+}
+
+.contacts {
+	grid-column: 2;
+	padding: 2%;
+	font-size: 1.5rem;
+}
+
+input[type="submit"] {
+	background-color: #fef1d7;
+	padding: 2%;
+	cursor: pointer;
+	color: #370511;
+	border-radius: 10px;
+	border: 0 none;
+	transition: background-color .5s, font-size .5s, color .5s;
+}
+
+input[type="submit"]:hover {
+	background-color: #775860;
+	font-size: 1rem;
+	color: white;
+}
+
+input {
+	margin: 0px 10px 10px;
+	border-radius: 8px;
+	border: 0 none;
+}
+
+button, input {
+	font-family: inherit;
+	padding: 1%;
+	text-align: center;
+}
+
+label {
+	font-weight: bold;
+	font-size: 20px;
+}
+
+.social-icons {
+	display: grid;
+  	grid-template-columns: 3;
+	text-align: center;
+}
+
+.socials:hover {
+	opacity: 50%;
+}
+
+
+/* Responsive */
+
+@media screen and (max-width:800px) {
+
+	body {
+    font-size: .75rem;
+	}
+}
+
+@media screen and (max-width:880px) {
+
+
+	.lead {
+	background-color:rgba(255,255,255,.60);
+    padding: 5px;
+    border-radius: 5px;
+	}
+	
+	.display-4 {
+	background-color:rgba(255,255,255,.60);
+    padding: 5px;
+    border-radius: 5px;
+	}
+}
